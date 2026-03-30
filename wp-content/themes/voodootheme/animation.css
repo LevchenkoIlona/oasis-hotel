@@ -1,0 +1,53 @@
+.fadeInBottom {
+    -webkit-animation-duration: 700ms;
+    animation-duration: 700ms;
+	-webkit-animation-delay: 300ms;
+    animation-delay: 300ms;
+    -webkit-animation-name: fadeInBottom;
+    animation-name: fadeInBottom;
+	display: inline-block;
+	position: relative;
+}
+@keyframes fadeInBottom {
+  from {
+    -webkit-transform: translate3d(0, 70px, 0);
+            transform: translate3d(0, 70px, 0);
+			opacity: 0;
+  }
+  to {
+    
+    -webkit-transform: translate3d(0, 0, 0);
+            transform: translate3d(0, 0, 0);
+			opacity: 1;
+  }
+}
+.fadeInLeft {
+    -webkit-animation-duration: 700ms;
+    animation-duration: 700ms;
+    -webkit-animation-name: fadeInLeft;
+    animation-name: fadeInLeft;
+	position: absolute;
+}
+@keyframes fadeInLeft {
+  from {
+    right: -100%;
+	opacity: 0;
+  }
+  to {
+    right: 40px;
+	opacity: 1;
+  }
+}
+
+@media (max-width:999px){
+	@keyframes fadeInLeft {
+	  from {
+		right: -100%;
+		opacity: 0;
+	  }
+	  to {
+		right: 0px;
+		opacity: 1;
+	  }
+	}
+}

@@ -1,0 +1,760 @@
+/*
+Theme Name: Voodoo theme
+Theme URI: https://voodoo.ru/
+Description: Voodoo theme
+Version: 1.0
+Author: Voodoo
+Author URI: https://voodoo.ru/
+*/
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+body {margin: 0; font-family: 'Rubik', sans-serif; color: #000;}
+* {
+	box-sizing: border-box;
+}
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+.container:after {
+	content: '';
+	display: table;
+	width: 100%;
+}
+#wpadminbar {
+	opacity: 0.3;
+}
+.show {
+	display: block !important;
+}
+.text-404 h1 {
+	font-weight: 500;
+    font-size: 48px;
+}
+.size-full {
+	max-width: max-content;
+}
+.row {
+	margin-left: -15px;
+	margin-right: -15px;
+}
+.row:after {
+    display: table;
+    content: "";
+	width: 100%;
+}
+.pop_up_block .wpcf7 form .wpcf7-response-output {
+	position: absolute;
+    z-index: 3;
+    background: #fff;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    top: 0;
+}
+b, bold, strong {
+	font-weight: 500;
+}
+header {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	z-index: 20;
+
+}
+footer {position: relative; width: 100%;}
+p {margin-top: 0;  font-size: 16px;    line-height: 1.4;}
+a {color:inherit; text-decoration: inherit;}
+table {
+    width: 100%;
+    border-spacing: 0;
+    text-align: center;
+    border: 1px solid #c0c0c0;
+	border-collapse: collapse;
+}
+table tr:first-child td {
+	background-color: #e7ebed;
+}
+textarea {
+    resize: none; /* Запрещаем изменять размер */
+	font-family: inherit;
+}
+.gt3pg_photo_gallery .gt3pg_img_wrap {
+	background-size: contain !important;
+}
+#logo-voodoo {
+	width: 130px;
+	float: right;
+}
+#logo-voodoo .st0 {
+	fill: #9e9e9e;
+}
+.logo {
+	display: block;
+	background-image: url(/oasis-hotel//wp-content/themes/voodootheme/images/logo.png);
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center;
+}
+.container {
+	width: 100%;
+	padding-left: 40px;
+	padding-right: 40px;
+	margin: 0 auto;
+	position: relative;
+}
+.menu-item {
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 500;
+    margin-right: 15px;
+    position: relative;
+}
+.menu-item a:hover {
+    color: var(--hover);
+	text-decoration: none;
+}
+.current-menu-item a {
+	color: var(--hover);
+}
+.wp-block-lazyblock-dokument {
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+.wp-block-lazyblock-dokument svg {
+	float: left;
+    margin-right: 5px;
+}
+.gt3pg-type-rectangle .gt3pg_img_wrap {
+	background-size: cover !important;
+}
+.pop_up_block {
+	display: none;
+	position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    z-index: 11;
+    left: 0;
+}
+.fon {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #00000069;
+    z-index: 2;
+}
+.pop_up_block .form_body {
+    left: calc(50% - 160px);
+    top: 10%;
+    padding: 30px 20px;
+    width: 320px;
+    padding-top: 40px;
+    position: absolute;
+    z-index: 3;
+    background-color: #fff;
+	/*color: #fff;*/
+}
+.close_form {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    right: 10px;
+    top: 10px;
+    cursor: pointer;
+}
+.wpcf7-spinner {position: absolute !important;}
+.wp-block-separator {
+    margin: 20px 0;
+    visibility: hidden;
+}
+.size-full {
+	width: 100%;
+    height: auto;
+}
+.wp-block-image .aligncenter img {
+	margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+.wpcf7 .ajax-loader {position: absolute !important;}
+h1 {font-size: 44px;color: inherit;margin: 0;}
+h2 {font-size: 22px; font-weight: 600;}
+h3 {font-size: 18px; font-weight: 600;}
+#page ul li {font-size: 16px; line-height: 30px;}
+#page ol li {font-size: 16px; line-height: 36px;}
+ul {padding: 0;padding-left: 15px;}
+ol {padding: 0;padding-left: 10px;}
+td {padding: 10px;    border: 1px solid #8080804d;}
+.wp-block-file__button {display:none;}
+.wp-block-file:before {content: ''; background-image: url(/oasis-hotel//wp-content/themes/voodootheme/images/doc2.svg); width: 17px; height: 22px; display: block;    float: left;    background-size: contain;    background-position: center;    background-repeat: no-repeat;}
+.wp-block-file a {margin-left: 15px; text-decoration: underline;line-height: 22px;}
+.wp-block-file a:hover {text-decoration: none;}
+.wp-block-image img {
+    max-width: 100%;
+    height: auto;
+}
+.wp-block-image {
+    margin: 0;
+}
+.go-top-arrow {
+    width: 50px;
+    height: 50px;
+}
+.fa-chevron-up {
+    color: #000;
+    font-size: 24px;
+    position: absolute;
+    left: calc(50% - 10.5px);
+    top: calc(50% - 12px);
+}
+.go-top-arrow:hover {
+
+}
+.hide {visibility:hidden;}
+.content {width:1230px;margin:0 auto;clear: both;position: relative;}
+.content:after {
+	content: '';
+	display: table;
+	width: 100%;
+}
+.content-mini {width:830px;margin:0 auto;clear: both;position: relative;}
+.content-long {width:100%;margin:0 auto;clear: both;position: relative;}
+.flex {display: flex;}
+#map {height: 590px;}
+#page {clear: both;}
+.otstup-100 {padding-top: 100px;}
+.otstup-80 {padding-top: 80px;}
+.otstup-60 {padding-top: 60px;}
+.otstup-50 {padding-top: 50px;}
+.otstup-40 {padding-top: 40px;}
+.otstup-20 {padding-top: 20px;}
+.bottom-otstup-100 {padding-bottom: 100px;}
+.bottom-otstup-80 {padding-bottom: 80px;}
+.bottom-otstup-60 {padding-bottom: 60px;}
+.bottom-otstup-50 {padding-bottom: 50px;}
+.bottom-otstup-40 {padding-bottom: 40px;}
+.bottom-otstup-30 {padding-bottom: 30px;}
+.col-12 {float:left;width:100%;}
+.col-9 {float:left;width:75%;}
+.col-8 {float:left;width:66.66666667%;}
+.col-6 {float:left;width:50%;}
+.col-4 {float:left;width:33.33333333%;}
+.col-3 {float:left;width:25%;}
+.col-2 {float:left;width:16.66666667%;}
+.col-1 {float:left;width:8.33333333%;}
+.nav-links {float: right;}
+.nav-links a {text-decoration:none;    padding: 0 5px;}
+.page-numbers.current {font-weight: 600;color: #203d4d;}
+.page-numbers	{color: grey;    padding: 0 5px;}
+.nav-links a:hover {color: #203d4d;}
+.pagination-block {    width: 100%;    float: left;     margin-bottom: 30px;}
+.float-left {float:left;}
+.align-center {text-align:center;}
+.relative {position: relative;}
+.return-404 {font-size: 12px;    text-decoration: underline;}
+.logo-404 {float: left;    margin-right: 30px;    padding-top: 30px;}
+.logo-404 img {    max-width: 300px;}
+.text-404 {float: left;    margin-bottom: 30px;}
+
+
+.menu-container {display: inline-block;width:100%;}
+.menu-item a { text-decoration:none;}
+.menu-item {}
+.top-menu {margin-top: 0; margin-bottom: 0; padding: 0;}
+.top-menu > .menu-item {}
+.top-menu > .menu-item:hover {}
+.top-menu > .menu-item:hover a {}
+
+.slider-zone {position: relative;}
+.text-under-form a {text-decoration: underline;}
+
+/* картинка на странице */
+.minimized {
+width: 300px;
+cursor: pointer;
+}
+
+/* увеличенная картинка */
+#magnify {
+display: none;
+
+/* position: absolute; upd: 24.10.2016 */
+position: fixed;
+
+height: auto;
+z-index: 9999;
+}
+
+#magnify img {
+width: 100%;
+}
+
+/* затемняющий фон */
+#overlay {
+display: none;
+
+background: #000;
+position: fixed;
+top: 0;
+left: 0;
+height: 100%;
+width: 100%;
+opacity: 0.5;
+z-index: 9990;
+}
+
+/* кнопка закрытия */
+#close-popup {
+width: 30px;
+height: 30px;
+padding: 0px;
+background: #FFFFFF;
+border: 1px solid #AFAFAF;
+border-radius: 15px;
+cursor: pointer;
+position: absolute;
+top: 15px;
+right: 15px;
+}
+
+#close-popup i {
+width: 28px;
+height: 28px;
+background: url(/oasis-hotel//wp-content/themes/voodootheme/images/krestik.svg) no-repeat center center;
+background-size: 16px 16px;
+display: block;
+}
+
+/***********/
+
+
+
+
+.inp-obertka input {width: 200px;    border-radius: 5px;    height: 40px;    border: none;    background-color: #f5f5f5; padding-left: 15px;    box-sizing: border-box;    font-size: 14px;}
+.form-message textarea { border: none;    background-color: #f5f5f5;padding-left: 15px;    box-sizing: border-box;    font-size: 14px;    font-family: inherit;}
+.inp-obertka select {width: 200px;    border-radius: 5px;    height: 40px;    border: none;    background-color: #f5f5f5; padding-left: 15px;    box-sizing: border-box;    font-size: 14px;}
+
+input:not(.wpcf7-submit)::-webkit-input-placeholder {color:rgb(42,54,59);}
+input:not(.wpcf7-submit)::-moz-placeholder          {color:rgb(42,54,59);}/* Firefox 19+ */
+input:not(.wpcf7-submit):-moz-placeholder           {color:rgb(42,54,59);}/* Firefox 18- */
+input:not(.wpcf7-submit):-ms-input-placeholder      {color:rgb(42,54,59);}
+
+textarea::-webkit-input-placeholder {color:rgb(42,54,59);}
+textarea::-moz-placeholder          {color:rgb(42,54,59);}/* Firefox 19+ */
+textarea:-moz-placeholder           {color:rgb(42,54,59);}/* Firefox 18- */
+textarea:-ms-input-placeholder      {color:rgb(42,54,59);}
+
+
+.inp-obertka {float:left;}
+input {font-family: inherit;}
+
+.text-under-form {   
+	display: inline-block;
+    margin: 20px 0;
+    font-size: 12px;
+    color: #808080;
+    margin-top: 10px;}
+
+.sandwich, .phone-mobile {display:none;}
+
+.go-top-arrow {
+	background-color: #d0d7dd;
+	position: relative;
+	border-radius: 50%;
+}
+.go-top-arrow:hover {
+	background-color: #ff4479;
+}
+#toTop {
+    position: fixed;
+    right: 50px;
+    opacity: 1;
+    cursor: pointer;
+    z-index: 1;
+    bottom: 100px;
+}
+.go-top-arrow svg {
+	width: 18px;
+	position: absolute;
+	left: calc(50% - 9px);
+	top: calc(50% - 7px);
+	height: 14px;
+	-moz-transform: rotate(180deg); /* Для Firefox */
+    -ms-transform: rotate(180deg); /* Для IE */
+    -webkit-transform: rotate(180deg); /* Для Safari, Chrome, iOS */
+    -o-transform: rotate(180deg); /* Для Opera */
+    transform: rotate(180deg);
+}
+.go-top-arrow .fil0 {
+	fill: #fff;
+}
+.alignleft {
+	    float: left;
+    margin-right: 15px;
+    margin-bottom: 15px;
+}
+.slick-dots {
+    position: absolute;
+    bottom: 25px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-align: center;
+    right: 45px;
+    width: auto;
+    z-index: 10;
+}
+.slick-dots li button {
+	background-color: #fff;
+	border-radius:50%;
+	margin: 0 7px;
+	width: 16px;
+    height: 16px;
+	    position: relative;
+}
+.slick-dots li.slick-active button:before {
+    opacity: 1;
+	font-size: 50px;
+    color: black;
+}
+.slick-dots li button:before {
+	opacity: 0;
+	top: calc(50% - 4px);
+	left: calc(50% - 4px);
+	content: '';
+	background-color: #000;
+	border-radius: 50%;
+	width: 8px;
+	height: 8px;
+}
+.slick-dots li button:hover:before {
+	opacity: 0;
+}
+.slick-dots li.slick-active button:hover:before {
+	opacity: 1;
+}
+
+.orient {
+	display: flex;
+	gap: 50px;
+}
+.left.orient .sh_col2 {
+	order: 1;
+	border-right: 0;
+}
+.left.orient .sh_col1 {
+	order: 2;
+}
+.right.orient .sh_col2 {
+	border-left: 0;
+}
+.wp-block-lazyblock-shahmatnyj-blok {
+	padding: 20px 0;
+	width: 100%;
+    display: table;
+}
+.shah_text {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	padding: 40px 50px;
+	color: #fff;
+}
+.shah_col {
+	float: left;
+	width: 50%;
+	    display: inline-block;
+	position: relative;
+}
+.sh_col2 {
+	padding: 10px 0px;
+}
+.sh_col1 img {
+	width: 100%;
+}
+textarea, input:not(.wpcf7-submit, [type="checkbox"], [type="radio"]), form select {
+    border-radius: 5px;
+    background-color: #fff;
+    border: 1px solid #d9d9d9;
+    padding-left: 10px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #000;
+    height: 50px;
+    line-height: 48px;
+    float: unset;
+    width: 100%;
+    margin-bottom: 15px;
+}
+.privacy_text {
+    font-size: 12px;
+    line-height: 18px;
+    margin-bottom: 10px;
+    color: #a5a5a5;
+    width: 100%;
+    display: inline-block;
+}
+.privacy_text a {
+	text-decoration: underline;
+}
+.privacy_text a:hover {
+	text-decoration: none;
+}
+.wpcf7-not-valid-tip {
+    position: absolute;
+    width: 100%;
+    display: inline-block;
+    left: 12px;
+    text-align: start;
+    top: 19px;
+	color: red !important;
+    font-size: 12px !important;
+}
+.scrolled {
+    box-shadow: 0px 1px 5px 1px rgba(0, 0, 0, 0.21);
+    -webkit-box-shadow: 0px 1px 5px 1px rgba(0, 0, 0, 0.21);
+    -moz-box-shadow: 0px 1px 5px 1px rgba(0, 0, 0, 0.21);
+}
+
+#cookie_notification{
+  display: none;
+  position: fixed;
+    bottom: 15px;
+    left: 20px;
+    right: 20px;
+    width: auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 4px;
+    box-shadow: 2px 3px 10px rgb(0 0 0 / 40%);
+    z-index: 100;
+}
+
+#cookie_notification p{
+  margin: 0 0 10px;
+      font-size: 14px;
+  text-align: left;
+}
+.cookie_accept {
+    margin-top: 10px;
+	border: 0;
+	font-size: 14px;
+    letter-spacing: 0px;
+    line-height: 20px;
+    color: #000000;
+    font-weight: 400;
+    display: inline-block;
+    outline: none;
+    text-decoration: none;
+    background-color: #d0e2ee;
+    height: 36px;
+    line-height: 36px;
+    padding: 0 25px;
+    border-radius: 4px;
+	cursor: pointer;
+	float: right;
+}
+#cookie_notification p a {
+	color: #5a94bb;
+}
+.wpcf7-acceptance input {
+	height: auto !important;
+	width: auto !important;
+	margin: 0 10px 0 0 !important;
+	float: left !important;
+}
+.wpcf7-acceptance .wpcf7-list-item {
+	margin: 0 0 15px 0;
+	text-align: start;
+}
+.wpcf7-acceptance a {
+	color: #ff7923;
+	text-decoration: underline;
+	position: relative;
+    top: 3px;
+}
+.wpcf7-acceptance a:hover {
+	text-decoration: none;
+}
+.wpcf7-form p.mini {
+	width: 100%;
+	display: inline-block;
+	font-size: 14px;
+	margin-bottom: 10px;
+	text-align: start;
+	margin-top: 7px;
+}
+.wpcf7-not-valid-tip {
+    color: red;
+    font-size: 12px;
+    font-weight: normal;
+    display: block;
+    position: absolute;
+    left: 0px;
+    top: auto;
+    bottom: -1px;
+    width: 100%;
+    text-align: start;
+}
+.wpcf7-form-control-wrap {
+    position: relative;
+	    display: block;
+}
+
+/** 1024 **/
+@media (max-width:1200px) and (min-width: 1000px){
+	.content {
+		width: 100%;
+	padding-left: 20px;
+	padding-right: 20px;
+	}
+}
+
+/** mobile **/
+@media (max-width:999px){
+	.shah_col {
+	width: 100%;
+	    float: unset;
+}
+.orient {
+	display: block;
+}
+.otstup-100 {padding-top: 50px;}
+.otstup-80 {padding-top: 40px;}
+.otstup-70 {padding-top: 35px;}
+.otstup-60 {padding-top: 30px;}
+.otstup-50 {padding-top: 25px;}
+.otstup-40 {padding-top: 20px;}
+.otstup-20 {padding-top: 10px;}
+.bottom-otstup-120 {padding-bottom: 60px;}
+.bottom-otstup-110 {padding-bottom: 55px;}
+.bottom-otstup-100 {padding-bottom: 50px;}
+.bottom-otstup-80 {padding-bottom: 40px;}
+.bottom-otstup-60 {padding-bottom: 30px;}
+.bottom-otstup-50 {padding-bottom: 25px;}
+.bottom-otstup-40 {padding-bottom: 20px;}
+.bottom-otstup-30 {padding-bottom: 15px;}
+.bottom-otstup-20 {padding-bottom: 10px;}
+.content-mini, .content {width: 100%; padding-left: 20px;    padding-right: 20px;    box-sizing: border-box;}
+header ul {
+    display: block;
+    justify-content: unset;
+    text-align-last: auto;
+}
+.c-hamburger {
+  z-index: 10;
+  display: block;
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  width: 50px;
+  height: 50px;
+  font-size: 0;
+  text-indent: -9999px;
+  appearance: none;
+  box-shadow: none;
+  border-radius: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+ 
+.c-hamburger:focus {
+  outline: none;
+}
+.c-hamburger span {
+  display: block;
+  position: absolute;
+  top: 24px;
+  left: 12px;
+  right: 12px;
+  height: 3px;
+  background: #000;
+}
+ 
+.c-hamburger span::before,
+.c-hamburger span::after {
+  position: absolute;
+  display: block;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #000;
+  content: "";
+}
+ 
+.c-hamburger span::before {
+  top: -10px;
+}
+ 
+.c-hamburger span::after {
+  bottom: -10px;
+}
+
+.c-hamburger--htx {
+  background-color: #fdb813;
+}
+ 
+.c-hamburger--htx span {
+  transition: background 0s 0.3s;
+}
+ 
+.c-hamburger--htx span::before,
+.c-hamburger--htx span::after {
+  transition-duration: 0.3s, 0.3s;
+  transition-delay: 0.3s, 0s;
+}
+ 
+.c-hamburger--htx span::before {
+  transition-property: top, transform;
+}
+ 
+.c-hamburger--htx span::after {
+  transition-property: bottom, transform;
+}
+
+.c-hamburger--htx.is-active {
+  background-color: #fdb813;
+}
+ 
+.c-hamburger--htx.is-active span {
+  background: none;
+}
+ 
+.c-hamburger--htx.is-active span::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+ 
+.c-hamburger--htx.is-active span::after {
+  bottom: 0;
+  transform: rotate(-45deg);
+}
+ 
+.c-hamburger--htx.is-active span::before,
+.c-hamburger--htx.is-active span::after {
+  transition-delay: 0s, 0.3s;
+}
+.sandwich {
+	    display: block;
+    float: right;
+    margin-top: 10px;
+    position: absolute;
+    right: 10px;
+    top: -60px;
+	}
+/*.content-mini, .content {
+	max-width: 450px;
+}*/
+.container {
+	padding-left: 20px;
+    padding-right: 20px;
+}
+
+}
+/** mobile end **/

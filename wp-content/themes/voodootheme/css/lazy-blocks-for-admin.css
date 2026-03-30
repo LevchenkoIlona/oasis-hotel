@@ -1,0 +1,18 @@
+.lzb-preview-server .wp-block-lazyblock-podrobnee, .lzb-preview-server .wp-block-lazyblock-vakansiya {display: none;}
+.lzb-preview-server {display: none;}
+.has-carousel {height: 100%;}
+.file {
+	float:left;
+	width: 18px; height: 24px;
+	background-image: url(/oasis-hotel//wp-content/themes/voodootheme/images/icons_dok.png);
+	margin-right: 10px;
+}
+blockquote {
+	border-left: 3px solid;
+	margin: 0;
+    margin-left: 20px;
+    padding-left: 20px;
+}
+.acf-image-uploader .image-wrap img {
+	    max-width: 300px;
+}

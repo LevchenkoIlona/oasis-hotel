@@ -1,0 +1,84 @@
+.green-line {
+	height: 3px;
+    width: 100%;
+    background-color: #4fab31;
+    margin: 40px 0;
+}
+.lined-body {
+	text-align: center;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.podrobnee-body {display:none;}
+.podrobnee-title, .podrobnee-close {
+	cursor: pointer;
+    text-decoration: underline;
+    margin-bottom: 20px;
+}
+.wp-block-lazyblock-vakansiya {
+	margin-bottom: 20px;
+}
+.carrier-block {background-color: #f1f1f1;border-radius: 5px;}
+.carrier-title	{cursor:pointer;font-size: 20px;line-height: 36px;color: rgb(42,54,59); font-weight: 600;position: relative;padding: 15px 30px;} 
+.carrier-title:after {
+	content: "";
+    position: absolute;
+    right: 30px;
+    width: 25px;
+    height: 25px;
+    background-image: url(/oasis-hotel//wp-content/themes/voodootheme/images/krestik.svg);
+    top: calc(50% - 12px);
+	transform: rotate(45deg);
+	transition: 0.3s all;
+}
+.minus:after {
+	transform: rotate(0deg);
+}
+.carrier-body {border-top: 1px solid #d8d8d8; display:none; margin-bottom: 0px;padding: 25px 30px 45px 30px; font-size: 16px;}
+.carrier-body p {font-size: 16px;}
+.active-carrier {display:block;} 
+
+.img-inside {
+	width: calc(50% - 15px);
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    float: left;
+	margin-right: 30px;
+}
+.wp-block-lazyblock-tekst-kartinka .img-inside {margin-right: 0px; margin-left: 30px;}
+.text-inside {
+	width: calc(50% - 15px);
+    float: left;
+}
+.img-text-lazy-block {
+	width: 100%;
+float: left;
+margin: 30px 0;
+}
+.vigoda {padding-bottom: 25px;}
+.vigoda:before {content: ''; background-image: url(/oasis-hotel//wp-content/themes/voodootheme/images/galochka.png); width: 33px; height: 34px;display: block;
+    float: left;
+    margin-right: 10px;
+    margin-top: -5px;
+}
+/****************/
+.carrier-block-btn-title {
+	    font-size: 16px;
+    padding: 15px 20px;
+    border: 1px solid #b3c935;
+    border-radius: 3px;
+    text-decoration: none;
+    background-color: #fff;
+	cursor: pointer;
+	width: 110px;
+    text-align: center;
+}
+.carrier-block-btn-title:hover {color:#b3c935;}
+.carrier-block-btn-title:before {content:  url(/oasis-hotel//wp-content/themes/voodootheme/images/podrobnee_strel_vniz_passiv.png);margin-right: 10px;}
+.carrier-block-btn-title:hover:before {content:  url(/oasis-hotel//wp-content/themes/voodootheme/images/podrobnee_strel_vniz_activ.png);}
+.carrier-block-btn {display: inline-block;margin: 30px 0;}
+.carrier-block-btn-body {display:none; margin-bottom: 10px;padding: 25px 30px 45px 30px; font-size: 18px;}
+.carrier-block-btn-body p {font-size: 18px;}
+/****************/
